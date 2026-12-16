@@ -3,18 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/gilda-display-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/hanken-grotesk-latin-400-normal.woff2" crossorigin>
+  <meta property="og:image:alt" content="Dra. Sabrina Alves, cirurgiã-dentista na Barra da Tijuca">
+  <script defer src="js/contato.js"></script>
   <meta name="theme-color" content="#FBF7F4">
   <title>Dra. Sabrina Alves | Harmonização Facial na Barra da Tijuca</title>
-  <meta name="description" content="Conheça a avaliação Full Face da Dra. Sabrina Alves, com atendimento em harmonização facial na Barra da Tijuca, Rio de Janeiro. Agende pelo WhatsApp.">
+  <meta name="description" content="Harmonização e rejuvenescimento facial na Barra da Tijuca, Rio de Janeiro. Agende uma avaliação Full Face com a Dra. Sabrina Alves, cirurgiã-dentista, CRO-RJ 60923.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dra. Sabrina Alves | Harmonização Facial na Barra da Tijuca">
-  <meta property="og:description" content="Conheça a avaliação Full Face da Dra. Sabrina Alves, com atendimento em harmonização facial na Barra da Tijuca, Rio de Janeiro. Agende pelo WhatsApp.">
+  <meta property="og:description" content="Harmonização e rejuvenescimento facial na Barra da Tijuca, Rio de Janeiro. Agende uma avaliação Full Face com a Dra. Sabrina Alves, cirurgiã-dentista, CRO-RJ 60923.">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://dra-sabrina-bio.vercel.app/">
   <link rel="canonical" href="https://dra-sabrina-bio.vercel.app/">
   <meta property="og:image" content="https://dra-sabrina-bio.vercel.app/img/close-600.webp">
-  <script type="application/ld+json">
-{
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -32,23 +35,18 @@
       "image": "https://dra-sabrina-bio.vercel.app/img/close-600.webp",
       "knowsAbout": [
         "Harmonização facial",
-        "Avaliação Full Face"
+        "Avaliação Full Face",
+        "Rejuvenescimento facial"
       ],
       "sameAs": [
         "https://www.instagram.com/dra.sabrinaalves_/",
         "https://www.google.com/maps/place/Dra.+Sabrina+Alves+%2FHarmoniza%C3%A7%C3%A3o+Facial/@-23.0021337,-43.3957223,17z/data=!3m1!4b1!4m6!3m5!1s0xa01ed51d717e035f:0xd128f57d16d44feb!8m2!3d-23.0021337!4d-43.3957223!16s%2Fg%2F11_00q4fqp"
       ],
       "workLocation": {
-        "@type": "Place",
-        "hasMap": "https://www.google.com/maps/place/Dra.+Sabrina+Alves+%2FHarmoniza%C3%A7%C3%A3o+Facial/@-23.0021337,-43.3957223,17z/data=!3m1!4b1!4m6!3m5!1s0xa01ed51d717e035f:0xd128f57d16d44feb!8m2!3d-23.0021337!4d-43.3957223!16s%2Fg%2F11_00q4fqp",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Av. das Américas, 8585 - Barra da Tijuca",
-          "addressLocality": "Rio de Janeiro",
-          "addressRegion": "RJ",
-          "addressCountry": "BR"
-        }
-      }
+        "@id": "https://dra-sabrina-bio.vercel.app/#consultorio"
+      },
+      "jobTitle": "Cirurgiã-dentista",
+      "identifier": "CRO-RJ 60923"
     },
     {
       "@type": "WebPage",
@@ -61,15 +59,99 @@
       "mainEntity": {
         "@id": "https://dra-sabrina-bio.vercel.app/#sabrina"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "description": "Harmonização e rejuvenescimento facial na Barra da Tijuca, Rio de Janeiro. Agende uma avaliação Full Face com a Dra. Sabrina Alves, cirurgiã-dentista, CRO-RJ 60923.",
+      "about": {
+        "@id": "https://dra-sabrina-bio.vercel.app/#consultorio"
+      }
+    },
+    {
+      "@type": "Dentist",
+      "hasMap": "https://www.google.com/maps/place/Dra.+Sabrina+Alves+%2FHarmoniza%C3%A7%C3%A3o+Facial/@-23.0021337,-43.3957223,17z/data=!3m1!4b1!4m6!3m5!1s0xa01ed51d717e035f:0xd128f57d16d44feb!8m2!3d-23.0021337!4d-43.3957223!16s%2Fg%2F11_00q4fqp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. das Américas, 8585 - Barra da Tijuca",
+        "addressLocality": "Rio de Janeiro",
+        "addressRegion": "RJ",
+        "addressCountry": "BR"
+      },
+      "@id": "https://dra-sabrina-bio.vercel.app/#consultorio",
+      "name": "Dra. Sabrina Alves",
+      "url": "https://dra-sabrina-bio.vercel.app/",
+      "image": "https://dra-sabrina-bio.vercel.app/img/close-600.webp",
+      "telephone": "+5521995703382",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.0021337,
+        "longitude": -43.3957223
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "14:00"
+        }
+      ],
+      "employee": {
+        "@id": "https://dra-sabrina-bio.vercel.app/#sabrina"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Procedimentos de harmonização facial",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Preenchimento com ácido hialurônico"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Toxina botulínica"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bioestimuladores de colágeno"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Rinomodelação"
+            }
+          }
+        ]
+      }
     }
   ]
-}
-  </script>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/bio.css?v=5">
-  <script src="/js/bio.js?v=4" defer></script>
-</head>
+}</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="bio.css?v=6">
+  <script src="js/bio.js?v=6" defer></script>
+<link rel="stylesheet" href="consulta.css?v=3">
+<link rel="stylesheet" media="(min-width:1000px)" href="desktop.css"></head>
 <body>
   <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
@@ -79,15 +161,15 @@
   <main class="page">
     <header class="profile">
       <picture class="profile-photo">
-        <source media="(min-width: 760px)" srcset="img/close-1000.webp 1000w, img/close-1500.webp 1500w" sizes="(min-width: 1200px) 720px, 62vw">
+        <source media="(min-width: 760px)" srcset="img/close-1000.webp 1000w, img/close-1500.webp 1500w" sizes="(min-width: 1540px) 910px, 62vw">
         <img class="portrait" src="img/close-600.webp" alt="Dra. Sabrina Alves, de terno branco" width="600" height="900" fetchpriority="high">
       </picture>
       <div class="profile-copy">
         <h1><span>Dra.</span> Sabrina Alves</h1>
-        <p class="specialty">Harmonização facial na Barra da Tijuca</p>
-        <p class="role">Founder &amp; CEO da Clinic Visage</p>
+        <p class="specialty">Harmonização e rejuvenescimento facial</p>
+        <p class="role">Cirurgiã-dentista · CRO-RJ 60923<br>Barra da Tijuca · Rio de Janeiro</p>
         <nav class="links" aria-label="Links da Dra. Sabrina Alves">
-          <a class="action primary" href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Vim%20pelo%20link%20da%20bio%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">
+          <a class="action primary" href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">
             <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span>Agendar pelo WhatsApp</span><span class="arrow" aria-hidden="true">↗</span>
           </a>
           <a class="action" href="https://www.instagram.com/dra.sabrinaalves_/">
@@ -99,6 +181,7 @@
             <span class="arrow" aria-hidden="true">↗</span>
           </a>
         </nav>
+<a class="reviews" href="https://www.google.com/maps/place/Dra.+Sabrina+Alves+%2FHarmoniza%C3%A7%C3%A3o+Facial/@-23.0021337,-43.3957223,17z/data=!3m1!4b1!4m6!3m5!1s0xa01ed51d717e035f:0xd128f57d16d44feb!8m2!3d-23.0021337!4d-43.3957223!16s%2Fg%2F11_00q4fqp"><span aria-hidden="true">★★★★★</span> 5,0 · Avaliações no Google ↗</a>
       </div>
     </header>
     <section class="about" id="sobre" aria-labelledby="about-title">
@@ -108,21 +191,20 @@
       </picture>
       <div class="about-copy">
         <h2 id="about-title">Quem sou eu</h2>
-        <p class="about-lead">Sou Sabrina Alves e trabalho com harmonização facial. Cada consulta começa com uma conversa sobre o que você gostaria de cuidar e o que quer preservar nos seus traços.</p>
+        <p class="about-lead">Sou Sabrina Alves, cirurgiã-dentista e fundadora da Clinic Visage. Cada consulta começa com uma conversa sobre o que você gostaria de cuidar e o que quer preservar nos seus traços.</p>
         <p>Na avaliação Full Face, observo o rosto como um todo, explico as opções com calma e monto um plano para o seu caso. Você tem tempo para tirar dúvidas e decidir no seu ritmo.</p>
         <p>Depois do procedimento, acompanho sua evolução nos retornos.</p>
       </div>
     </section>
     <section class="treatments" aria-labelledby="treatments-title">
       <h2 id="treatments-title">Avaliação Full Face</h2>
-      <p>Na consulta, conversamos sobre o que você quer cuidar e avaliamos o rosto como um todo. O plano é feito para o seu caso, respeitando seus traços e o seu ritmo.</p>
+      <p>O que você gostaria de realçar? Na avaliação Full Face, observo como o contorno, o volume e as expressões do rosto se relacionam. A partir dessa conversa, definimos juntos o que faz sentido para você.</p>
       <h3>Procedimentos de harmonização facial</h3>
-      <ul>
-        <li>Preenchimento com ácido hialurônico</li>
-        <li>Toxina botulínica</li>
-        <li>Bioestimuladores de colágeno</li>
-        <li>Rinomodelação</li>
-      </ul>
+      <div class="rows"><details><summary>Preenchimento com ácido hialurônico</summary><p>Conversamos sobre as áreas em que você percebe perda de volume ou gostaria de realçar o contorno, como os lábios ou o queixo.</p><a href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20conversar%20sobre%20preenchimento%20com%20%C3%A1cido%20hialur%C3%B4nico."><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> Agendar avaliação ↗</a></details>
+<details><summary>Toxina botulínica</summary><p>Na consulta, observo como as linhas de expressão aparecem quando você sorri, franze a testa ou levanta as sobrancelhas. Conversamos sobre quais movimentos deseja preservar.</p><a href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20conversar%20sobre%20toxina%20botul%C3%ADnica."><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> Agendar avaliação ↗</a></details>
+<details><summary>Bioestimuladores de colágeno</summary><p>Se a sua preocupação é a firmeza da pele, avaliamos as áreas que mais incomodam e conversamos sobre o estímulo à produção de colágeno e o acompanhamento ao longo do tempo.</p><a href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20conversar%20sobre%20bioestimuladores%20de%20col%C3%A1geno."><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> Agendar avaliação ↗</a></details>
+<details><summary>Rinomodelação</summary><p>Avaliamos o perfil e o contorno do nariz. Explico quais mudanças são possíveis com o preenchimento e quais são os limites da técnica.</p><a href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20conversar%20sobre%20rinomodela%C3%A7%C3%A3o."><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg> Agendar avaliação ↗</a></details>
+</div>
       <p>A indicação de cada procedimento é definida na avaliação.</p>
     </section>
     <section class="videos" aria-labelledby="videos-title">
@@ -138,51 +220,65 @@
         <li>
           <article class="reel">
             <h3 id="title-recado">Recado da Dra. Sabrina</h3>
-            <video controls muted loop playsinline preload="none" poster="vid/recado.webp" aria-labelledby="title-recado">
+            <video controls muted loop playsinline preload="none" data-poster="vid/recado.webp" aria-labelledby="title-recado">
               <source src="vid/recado.mp4" type="video/mp4">
             </video>
-            <a class="reel-link" href="https://www.instagram.com/p/DchBjsRzUyy/" aria-label="Ver Recado da Dra. Sabrina no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+            <div class="media-actions"><button class="hear" type="button" aria-label="Abrir vídeo original com áudio" title="Assistir com áudio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><a class="reel-link" href="https://www.instagram.com/p/DchBjsRzUyy/" aria-label="Ver Recado da Dra. Sabrina no Instagram" target="_blank" rel="noopener" title="Ver no Instagram"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a></div>
           </article>
         </li>
         <li>
           <article class="reel">
             <h3 id="title-detalhe">Cada detalhe importa</h3>
-            <video controls muted loop playsinline preload="none" poster="vid/detalhe.webp" aria-labelledby="title-detalhe">
+            <video controls muted loop playsinline preload="none" data-poster="vid/detalhe.webp" aria-labelledby="title-detalhe">
               <source src="vid/detalhe.mp4" type="video/mp4">
             </video>
-            <a class="reel-link" href="https://www.instagram.com/p/DgOXks3xp4C/" aria-label="Ver Cada detalhe importa no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+            <div class="media-actions"><button class="hear" type="button" aria-label="Abrir vídeo original com áudio" title="Assistir com áudio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><a class="reel-link" href="https://www.instagram.com/p/DgOXks3xp4C/" aria-label="Ver Cada detalhe importa no Instagram" target="_blank" rel="noopener" title="Ver no Instagram"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a></div>
           </article>
         </li>
         <li>
           <article class="reel">
             <h3 id="title-ator">Mais jovem, sem perder a identidade</h3>
-            <video controls muted loop playsinline preload="none" poster="vid/ator.webp" aria-labelledby="title-ator">
+            <video controls muted loop playsinline preload="none" data-poster="vid/ator.webp" aria-labelledby="title-ator">
               <source src="vid/ator.mp4" type="video/mp4">
             </video>
-            <a class="reel-link" href="https://www.instagram.com/p/De2cuWbTTKA/" aria-label="Ver Mais jovem, sem perder a identidade no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+            <div class="media-actions"><button class="hear" type="button" aria-label="Abrir vídeo original com áudio" title="Assistir com áudio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><a class="reel-link" href="https://www.instagram.com/p/De2cuWbTTKA/" aria-label="Ver Mais jovem, sem perder a identidade no Instagram" target="_blank" rel="noopener" title="Ver no Instagram"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a></div>
           </article>
         </li>
         <li>
           <article class="reel">
             <h3 id="title-consultorio">No consultório</h3>
-            <video controls muted loop playsinline preload="none" poster="vid/consultorio.webp" aria-labelledby="title-consultorio">
+            <video controls muted loop playsinline preload="none" data-poster="vid/consultorio.webp" aria-labelledby="title-consultorio">
               <source src="vid/consultorio.mp4" type="video/mp4">
             </video>
-            <a class="reel-link" href="https://www.instagram.com/p/DfkE2qgxWy-/" aria-label="Ver No consultório no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+            <div class="media-actions"><button class="hear" type="button" aria-label="Abrir vídeo original com áudio" title="Assistir com áudio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><a class="reel-link" href="https://www.instagram.com/p/DfkE2qgxWy-/" aria-label="Ver No consultório no Instagram" target="_blank" rel="noopener" title="Ver no Instagram"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a></div>
           </article>
         </li>
         <li>
           <article class="reel">
             <h3 id="title-olheiras">Preenchimento de olheiras</h3>
-            <video controls muted loop playsinline preload="none" poster="vid/olheiras.webp" aria-labelledby="title-olheiras">
+            <video controls muted loop playsinline preload="none" data-poster="vid/olheiras.webp" aria-labelledby="title-olheiras">
               <source src="vid/olheiras.mp4" type="video/mp4">
             </video>
-            <a class="reel-link" href="https://www.instagram.com/p/DdMihCQxDtc/" aria-label="Ver Preenchimento de olheiras no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
+            <div class="media-actions"><button class="hear" type="button" aria-label="Abrir vídeo original com áudio" title="Assistir com áudio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><a class="reel-link" href="https://www.instagram.com/p/DdMihCQxDtc/" aria-label="Ver Preenchimento de olheiras no Instagram" target="_blank" rel="noopener" title="Ver no Instagram"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg></a></div>
           </article>
         </li>
       </ul>
     </section>
-    <footer>Barra da Tijuca, Rio de Janeiro <span aria-hidden="true">·</span> CRO-RJ 60923</footer>
+    <section class="treatments faq"><h2>Perguntas frequentes</h2><div class="rows"><details><summary>Preciso escolher um procedimento antes da consulta?</summary><p>Não. Você pode começar contando o que gostaria de mudar ou preservar. A escolha é feita depois de conversar sobre as opções e tirar suas dúvidas.</p></details>
+<details><summary>Como agendo minha avaliação?</summary><p>Toque em “Agendar pelo WhatsApp” e informe os dias e horários de sua preferência. Aguarde a confirmação da equipe.</p></details>
+<details><summary>Como funciona o acompanhamento?</summary><p>Nos retornos, acompanho sua evolução e esclareço dúvidas. Combinamos as datas de acordo com o procedimento realizado.</p></details>
+<details><summary>Há atendimento aos sábados?</summary><p>Sim, das 9h às 14h, mediante agendamento pelo WhatsApp.</p></details>
+</div></section>
+<section class="visit" id="contato"><div><h2>Onde atendo</h2>
+<p>Av. das Américas, 8585<br>Barra da Tijuca · Rio de Janeiro, RJ</p>
+<a class="route" href="https://www.google.com/maps/place/Dra.+Sabrina+Alves+%2FHarmoniza%C3%A7%C3%A3o+Facial/@-23.0021337,-43.3957223,17z/data=!3m1!4b1!4m6!3m5!1s0xa01ed51d717e035f:0xd128f57d16d44feb!8m2!3d-23.0021337!4d-43.3957223!16s%2Fg%2F11_00q4fqp"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Ver rota no Google Maps <span aria-hidden="true">↗</span></a>
+<dl><dt>Segunda a sexta</dt><dd>9h às 18h</dd><dt>Sábado</dt><dd>9h às 14h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
+<a href="tel:+5521995703382">(21) 99570-3382</a>
+<a class="action primary" href="https://wa.me/5521995703382?text=Ol%C3%A1%2C%20Dra.%20Sabrina%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o.">
+            <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span>Agendar pelo WhatsApp</span><span class="arrow" aria-hidden="true">↗</span>
+          </a></div>
+<iframe loading="lazy" title="Localização do consultório na Barra da Tijuca" data-src="https://www.google.com/maps?q=-23.0021337,-43.3957223&amp;z=16&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></section>
+<footer>Dra. Sabrina Alves · Cirurgiã-dentista · Barra da Tijuca, Rio de Janeiro <span aria-hidden="true">·</span> CRO-RJ 60923</footer>
   </main>
-</body>
+<dialog aria-label="Vídeo original do Instagram"><form method="dialog"><strong></strong><button aria-label="Fechar">×</button></form><div id="player"></div></dialog><script src="js/player.js" defer></script></body>
 </html>

@@ -4,10 +4,25 @@ const motionButton = videoNavigation.querySelector('.video-motion');
 const videos = [...reelList.querySelectorAll('video')];
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const visibleVideos = new Set();
-let previewsPaused = reducedMotion.matches;
+let previewsPaused = reducedMotion.matches || navigator.connection?.saveData === true;
+function loadPoster(video) {
+  if (video.dataset.poster) {
+    video.poster = video.dataset.poster;
+    delete video.dataset.poster;
+  }
+}
+if ('IntersectionObserver' in window) {
+  const posters = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      loadPoster(entry.target);
+      posters.unobserve(entry.target);
+    }
+  }, {rootMargin: '500px'});
+  videos.forEach(video => posters.observe(video));
+} else videos.forEach(loadPoster);
 
 function updatePreviews() {
-  const shouldPlay = !previewsPaused && !document.hidden;
+  const shouldPlay = !previewsPaused && !document.hidden && !document.querySelector('dialog[open]');
 
   videos.forEach((video) => {
     if (shouldPlay && visibleVideos.has(video)) {
@@ -77,4 +92,21 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
 
   document.querySelectorAll('.about-photo, .about-copy, .section-head, .reels')
     .forEach((element) => revealObserver.observe(element));
+}
+
+const mapFrame = document.querySelector('#contato iframe[data-src]');
+if (mapFrame) {
+  const loadMap = () => {
+    mapFrame.src = mapFrame.dataset.src;
+    mapFrame.removeAttribute('data-src');
+  };
+  if ('IntersectionObserver' in window) {
+    const mapObserver = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        mapObserver.disconnect();
+        loadMap();
+      }
+    }, {rootMargin: '650px'});
+    mapObserver.observe(mapFrame);
+  } else loadMap();
 }
