@@ -59,3 +59,22 @@ if ('IntersectionObserver' in window) {
 } else {
   motionButton.hidden = true;
 }
+
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      if (!isIntersecting) return;
+
+      revealObserver.unobserve(target);
+      if (!reducedMotion.matches) {
+        target.animate([
+          { opacity: .45, transform: 'translateY(24px)' },
+          { opacity: 1, transform: 'translateY(0)' },
+        ], { duration: 780, easing: 'cubic-bezier(.16, 1, .3, 1)' });
+      }
+    });
+  }, { threshold: .12 });
+
+  document.querySelectorAll('.about-photo, .about-copy, .section-head, .reels')
+    .forEach((element) => revealObserver.observe(element));
+}
