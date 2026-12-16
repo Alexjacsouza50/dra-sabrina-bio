@@ -135,6 +135,16 @@ h2 { font-size: clamp(2.05rem, 8.5vw, 3.8rem); }
 .about-copy p + p { margin-top: 11px; }
 .about-copy .about-lead { color: var(--ink); }
 
+.treatments {
+  width: min(100% - var(--gutter) * 2, 1080px);
+  margin: 0 auto clamp(38px, 7vw, 78px);
+  padding: 0 clamp(0px, 4vw, 40px);
+}
+.treatments h2 { margin-bottom: 16px; }
+.treatments h3 { margin-top: 22px; font-size: 1.05rem; font-weight: 600; }
+.treatments p { max-width: 58ch; color: var(--soft); line-height: 1.55; }
+.treatments ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; padding: 0; list-style: none; }
+.treatments li { padding: 6px 12px; border: 1px solid var(--areia); border-radius: 999px; font-size: .88rem; }
 .videos {
   padding: clamp(26px, 6vw, 70px) max(var(--gutter), (100vw - 1080px) / 2) clamp(24px, 5vw, 58px);
   color: var(--perola);

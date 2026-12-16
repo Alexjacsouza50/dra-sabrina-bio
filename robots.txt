@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dra-sabrina-bio.vercel.app/sitemap.xml
