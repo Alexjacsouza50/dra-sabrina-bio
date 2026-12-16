@@ -62,11 +62,12 @@ practice.employee={'@id':person['@id']};
 page.description=html.match(/<meta name="description" content="([^"]+)"/)[1];
 page.about={'@id':practice['@id']};
 const services=[...html.split('class="videos"')[0].matchAll(/<summary>([^<]+)<\/summary>/g)].map(m=>m[1]);
-assert.deepEqual(services,["Preenchimento com ácido hialurônico","Toxina botulínica","Bioestimuladores de colágeno","Rinomodelação","Fios de PDO","PDRN","Bioremodelador","Tecnologias"]);
-practice.hasOfferCatalog={'@type':'OfferCatalog',name:'Procedimentos de harmonização facial',itemListElement:services.map(name=>({'@type':'Offer',itemOffered:{'@type':'Service',name}}))};
+assert.deepEqual(services,["Fios de PDO","PDRN","Bioremodelador","Tecnologias","Blefaroplastia"]);
+const offeredServices=services.filter(name=>name!=='Blefaroplastia');
+practice.hasOfferCatalog={'@type':'OfferCatalog',name:'Procedimentos de harmonização facial',itemListElement:offeredServices.map(name=>({'@type':'Offer',itemOffered:{'@type':'Service',name}}))};
 html=html.replace(raw,JSON.stringify(schema,null,2));
 assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
-assert.equal((html.match(/href="https:\/\/wa.me\/5521995703382\?/g)||[]).length,services.length+2);
+assert.equal((html.match(/href="https:\/\/wa.me\/5521995703382\?/g)||[]).length,offeredServices.length+2);
 assert.equal((html.match(/<video /g)||[]).length,5);
 for(const item of schema['@graph']) assert(item.url===base && item['@id'].startsWith(base));
 for(const ref of html.matchAll(/(?:href|src|poster|data-poster)="([^"]+)"/g)){
