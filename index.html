@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fbf7f4">
+  <meta name="theme-color" content="#211813">
   <title>Dra. Sabrina Alves | Links oficiais</title>
   <meta name="description" content="Agende sua avaliação, assista aos vídeos e conheça o trabalho da Dra. Sabrina Alves na Barra da Tijuca, Rio de Janeiro.">
   <meta property="og:type" content="website">
@@ -11,8 +11,8 @@
   <meta property="og:description" content="Agendamentos, atendimento e vídeos da Dra. Sabrina Alves.">
   <meta property="og:image" content="https://dra-sabrina-bio.vercel.app/img/close-600.webp">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/bio.css">
-  <script src="/js/bio.js" defer></script>
+  <link rel="stylesheet" href="/bio.css?v=2">
+  <script src="/js/bio.js?v=2" defer></script>
 </head>
 <body>
   <svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -27,12 +27,12 @@
   </svg>
   <main class="page">
     <header class="profile">
-      <picture>
+      <picture class="profile-photo">
         <source media="(min-width: 700px)" srcset="img/close-1000.webp">
         <img class="portrait" src="img/close-600.webp" alt="Dra. Sabrina Alves, de terno branco" width="600" height="900" fetchpriority="high">
       </picture>
       <div class="profile-copy">
-        <h1>Dra. Sabrina Alves</h1>
+        <h1><span>Dra.</span> Sabrina Alves</h1>
         <p class="specialty">Harmonização facial e odontologia</p>
         <p class="role">Founder &amp; CEO da Clinic Visage</p>
         <nav class="links" aria-label="Links da Dra. Sabrina Alves">
@@ -55,6 +55,7 @@
       <div class="section-head">
         <h2 id="videos-title">Meus vídeos</h2>
         <div class="video-nav" hidden>
+          <button type="button" class="video-motion" aria-pressed="false" aria-controls="reels">Pausar prévias</button>
           <button type="button" data-scroll="-1" aria-label="Vídeos anteriores" aria-controls="reels">←</button>
           <button type="button" data-scroll="1" aria-label="Próximos vídeos" aria-controls="reels">→</button>
         </div>
@@ -63,7 +64,7 @@
         <li>
           <article class="reel">
             <h3 id="title-recado">Recado da Dra. Sabrina</h3>
-            <video controls playsinline preload="none" poster="vid/recado.webp" aria-labelledby="title-recado">
+            <video controls muted loop playsinline preload="none" poster="vid/recado.webp" aria-labelledby="title-recado">
               <source src="vid/recado.mp4" type="video/mp4">
             </video>
             <a class="reel-link" href="https://www.instagram.com/p/DchBjsRzUyy/" aria-label="Ver Recado da Dra. Sabrina no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
@@ -72,7 +73,7 @@
         <li>
           <article class="reel">
             <h3 id="title-detalhe">Cada detalhe importa</h3>
-            <video controls playsinline preload="none" poster="vid/detalhe.webp" aria-labelledby="title-detalhe">
+            <video controls muted loop playsinline preload="none" poster="vid/detalhe.webp" aria-labelledby="title-detalhe">
               <source src="vid/detalhe.mp4" type="video/mp4">
             </video>
             <a class="reel-link" href="https://www.instagram.com/p/DgOXks3xp4C/" aria-label="Ver Cada detalhe importa no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
@@ -81,7 +82,7 @@
         <li>
           <article class="reel">
             <h3 id="title-ator">Mais jovem, sem perder a identidade</h3>
-            <video controls playsinline preload="none" poster="vid/ator.webp" aria-labelledby="title-ator">
+            <video controls muted loop playsinline preload="none" poster="vid/ator.webp" aria-labelledby="title-ator">
               <source src="vid/ator.mp4" type="video/mp4">
             </video>
             <a class="reel-link" href="https://www.instagram.com/p/De2cuWbTTKA/" aria-label="Ver Mais jovem, sem perder a identidade no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
@@ -90,7 +91,7 @@
         <li>
           <article class="reel">
             <h3 id="title-consultorio">No consultório</h3>
-            <video controls playsinline preload="none" poster="vid/consultorio.webp" aria-labelledby="title-consultorio">
+            <video controls muted loop playsinline preload="none" poster="vid/consultorio.webp" aria-labelledby="title-consultorio">
               <source src="vid/consultorio.mp4" type="video/mp4">
             </video>
             <a class="reel-link" href="https://www.instagram.com/p/DfkE2qgxWy-/" aria-label="Ver No consultório no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
@@ -99,7 +100,7 @@
         <li>
           <article class="reel">
             <h3 id="title-olheiras">Preenchimento de olheiras</h3>
-            <video controls playsinline preload="none" poster="vid/olheiras.webp" aria-labelledby="title-olheiras">
+            <video controls muted loop playsinline preload="none" poster="vid/olheiras.webp" aria-labelledby="title-olheiras">
               <source src="vid/olheiras.mp4" type="video/mp4">
             </video>
             <a class="reel-link" href="https://www.instagram.com/p/DdMihCQxDtc/" aria-label="Ver Preenchimento de olheiras no Instagram">Ver no Instagram <span aria-hidden="true">↗</span></a>
