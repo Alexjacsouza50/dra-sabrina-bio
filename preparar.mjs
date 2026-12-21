@@ -53,6 +53,17 @@ const byType=t=>schema['@graph'].find(x=>x['@type']===t);
 const practice=byType('Dentist');
 const person=byType('Person');
 const page=byType('WebPage');
+const instagram='https://www.instagram.com/dra.sabrinaalves_/';
+const facebook='https://www.facebook.com/profile.php?id=61596233031671';
+person.sameAs=[...new Set([instagram,facebook,...person.sameAs])];
+person.alternateName='@dra.sabrinaalves_';
+practice.sameAs=[instagram,facebook];
+practice.areaServed={'@type':'Place',name:'Barra da Tijuca, Rio de Janeiro, RJ'};
+page['@type']='ProfilePage';
+const profiles=`<nav aria-label="Redes sociais da Dra. Sabrina Alves" style="display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin:10px auto 0;font-size:15px;line-height:1.5">
+<a style="color:inherit;padding:8px 0;text-underline-offset:4px" rel="me" href="${instagram}">Instagram · @dra.sabrinaalves_</a>
+<a style="color:inherit;padding:8px 0;text-underline-offset:4px" rel="me" href="${facebook}">Facebook</a></nav>`;
+html=html.replace('</footer>',profiles+'</footer>');
 practice.geo={'@type':'GeoCoordinates',latitude:-23.0021337,longitude:-43.3957223};
 practice.openingHoursSpecification=[['Monday Tuesday Wednesday Thursday Friday','18:00'],['Saturday','14:00']].map(([days,closes])=>({
   '@type':'OpeningHoursSpecification',dayOfWeek:days.split(' ').map(d=>'https://schema.org/'+d),opens:'09:00',closes
@@ -126,7 +137,7 @@ for(const [slug,name,question,intro,subtitle,body,questions] of guides){
 <h2>${question}</h2><p>${intro}</p><h2>${subtitle}</h2><p>${body}</p></section>
 <aside><small>Para a consulta</small><h2>Perguntas para levar</h2><ol>${questions.map(q=>'<li>'+q+'</li>').join('')}</ol>
 ${booking?'<a class="cta" href="'+booking+'">Agendar avaliação pelo WhatsApp ↗</a><p>Av. das Américas, 8585<br>Barra da Tijuca · Rio de Janeiro</p>':'<a class="cta" href="/#procedimentos">Voltar aos procedimentos</a>'}</aside></main>
-<footer>Dra. Sabrina Alves · Cirurgiã-dentista · CRO-RJ 60923</footer></body></html>`;
+<footer style="display:block;text-align:center">Dra. Sabrina Alves · Cirurgiã-dentista · CRO-RJ 60923${profiles}</footer></body></html>`;
   writeFileSync('dist/'+slug+'.html',content);
 }
 copyFileSync('guia.css','dist/guia.css');
